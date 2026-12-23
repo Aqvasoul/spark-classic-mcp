@@ -1,10 +1,10 @@
-# Spark Classic for Claude (unofficial)
+# Spark Classic MCP (unofficial)
 
 An MCP server that lets Claude Desktop work with the mail in **Spark Classic** on your Mac. It finds emails, sums up the day, lists who is still waiting for your answer, saves attachments and prepares drafts. It cannot send email. This is a deliberate safety limit, so that nothing goes out automatically without you seeing it: you always press Send in Spark yourself.
 
 Русское описание: [README.ru.md](README.ru.md)
 
-> Not made, endorsed or supported by Readdle or Spark Mail Limited. Works only with Spark Classic 2.11.x, the older free app (tested with 2.11.72 on macOS 27). If you use the newer Spark Desktop, take the official [Spark for Claude](https://github.com/readdle/spark-claude-extension) instead.
+> Not made, endorsed or supported by Readdle, Spark Mail Limited or Anthropic. Works only with Spark Classic 2.11.x, the older free app (tested with 2.11.72 on macOS 27). If you use the newer Spark Desktop, take the official [Spark for Claude](https://github.com/readdle/spark-claude-extension) instead.
 
 ## What you can ask
 

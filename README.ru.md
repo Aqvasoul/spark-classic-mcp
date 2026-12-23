@@ -1,10 +1,10 @@
-# Spark Classic для Claude (неофициальный)
+# Spark Classic MCP (неофициальный)
 
 Коннектор, который даёт Claude Desktop доступ к почте в программе **Spark Classic** на вашем маке. Он ищет письма, делает сводку за день, показывает, кому вы не ответили, сохраняет вложения и готовит черновики. Отправлять письма он не умеет, и это сделано намеренно, в целях безопасности: без вашего внимания ни одно письмо не уйдёт автоматически. Кнопку «Отправить» в Spark всегда нажимаете вы.
 
 English: [README.md](README.md)
 
-> Проект не связан с Readdle и Spark Mail Limited. Работает только со Spark Classic 2.11.x, это прежняя бесплатная версия. Для нового Spark Desktop есть официальный [Spark for Claude](https://github.com/readdle/spark-claude-extension).
+> Проект не связан с Readdle, Spark Mail Limited и Anthropic. Работает только со Spark Classic 2.11.x, это прежняя бесплатная версия. Для нового Spark Desktop есть официальный [Spark for Claude](https://github.com/readdle/spark-claude-extension).
 
 ## Что можно попросить
 

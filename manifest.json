@@ -1,7 +1,7 @@
 {
   "manifest_version": "0.3",
   "name": "spark-classic-mcp",
-  "display_name": "Spark Classic for Claude (unofficial)",
+  "display_name": "Spark Classic MCP (unofficial)",
   "version": "0.6.0",
   "description": "Read, search and summarise email from the Spark (Classic) app on this Mac, see the email open on screen, save attachments and open pre-filled drafts in Spark.",
   "long_description": "Reads Spark's local database through a private snapshot copy (Spark's own files are never opened or changed). Optional direct IMAP line with an app password kept in the macOS Keychain. Nothing is ever sent automatically. Requires Full Disk Access for the Node.js binary set below.",
