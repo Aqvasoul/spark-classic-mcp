@@ -1,0 +1,123 @@
+{
+  "manifest_version": "0.3",
+  "name": "spark-classic-mcp",
+  "display_name": "Spark Classic for Claude (unofficial)",
+  "version": "0.6.0",
+  "description": "Read, search and summarise email from the Spark (Classic) app on this Mac, see the email open on screen, save attachments and open pre-filled drafts in Spark.",
+  "long_description": "Reads Spark's local database through a private snapshot copy (Spark's own files are never opened or changed). Optional direct IMAP line with an app password kept in the macOS Keychain. Nothing is ever sent automatically. Requires Full Disk Access for the Node.js binary set below.",
+  "author": {
+    "name": "spark-classic-mcp contributors"
+  },
+  "icon": "icon.png",
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.js",
+    "mcp_config": {
+      "command": "${user_config.node_path}",
+      "args": [
+        "--no-warnings",
+        "${__dirname}/server/index.js"
+      ],
+      "env": {}
+    }
+  },
+  "user_config": {
+    "node_path": {
+      "type": "file",
+      "title": "Node.js with Full Disk Access",
+      "description": "Absolute path to a Node.js 22+ binary that has Full Disk Access (System Settings > Privacy & Security > Full Disk Access). Tip: use the real path (e.g. /opt/homebrew/Cellar/node@22/<version>/bin/node) and pin it with brew pin.",
+      "default": "/opt/homebrew/bin/node",
+      "required": true
+    }
+  },
+  "tools": [
+    {
+      "name": "spark_status",
+      "description": "Check access to the Spark database and its structure"
+    },
+    {
+      "name": "spark_list_accounts",
+      "description": "Mail accounts with message and unread counts"
+    },
+    {
+      "name": "spark_list_folders",
+      "description": "Folders and Gmail labels with counts"
+    },
+    {
+      "name": "spark_search",
+      "description": "Search emails by words, sender, recipient, subject, account, folder, dates, flags"
+    },
+    {
+      "name": "spark_get_email",
+      "description": "Read one email in full with attachment list"
+    },
+    {
+      "name": "spark_get_thread",
+      "description": "Read a whole conversation"
+    },
+    {
+      "name": "spark_daily_digest",
+      "description": "Everything received and sent on a day, grouped by account and category"
+    },
+    {
+      "name": "spark_save_attachment",
+      "description": "Save attachments of an email to a folder on this Mac"
+    },
+    {
+      "name": "spark_get_open_email",
+      "description": "Read the email currently open in Spark"
+    },
+    {
+      "name": "spark_create_draft",
+      "description": "Open a pre-filled new email in Spark (the user presses Send)"
+    },
+    {
+      "name": "spark_waiting",
+      "description": "Emails you have not answered and people who have not answered you"
+    },
+    {
+      "name": "spark_find_contact",
+      "description": "Address book search, tolerant to spelling and alphabet"
+    },
+    {
+      "name": "spark_watch_check",
+      "description": "New emails from important senders since the previous check"
+    },
+    {
+      "name": "spark_watch_list",
+      "description": "Manage the list of important senders"
+    },
+    {
+      "name": "spark_open_email",
+      "description": "Open an email in Spark, optionally with a prepared reply on the clipboard"
+    },
+    {
+      "name": "spark_template",
+      "description": "Routine email templates with the newest file from a folder"
+    },
+    {
+      "name": "spark_find_dates",
+      "description": "Future dates and deadlines mentioned in emails"
+    },
+    {
+      "name": "spark_save_batch",
+      "description": "Save attachments of many emails by rule"
+    },
+    {
+      "name": "spark_search_attachments",
+      "description": "Search by words inside PDF / Word attachments"
+    },
+    {
+      "name": "spark_connect_mailbox",
+      "description": "Direct line to a mailbox: silent attachment download and finished drafts"
+    }
+  ],
+  "compatibility": {
+    "platforms": [
+      "darwin"
+    ],
+    "runtimes": {
+      "node": ">=22.5.0"
+    }
+  }
+}

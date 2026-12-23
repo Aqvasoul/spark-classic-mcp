@@ -1,0 +1,9 @@
+node_modules/
+*.mcpb
+.DS_Store
+# never commit mail, settings or exported files
+*.sqlite*
+config.json
+watch-state.json
+saved-files.json
+connect.log

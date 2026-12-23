@@ -1,0 +1,29 @@
+{
+  "name": "spark-classic-mcp",
+  "version": "0.6.0",
+  "description": "MCP server for the Spark Classic mail app on macOS: search, digest, unanswered mail, attachments and drafts for Claude Desktop",
+  "main": "server/index.js",
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "test": "node --no-warnings --test",
+    "selftest": "node --no-warnings scripts/selftest.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "imapflow": "^2.15.1",
+    "nodemailer": "^11.0.1",
+    "zod": "^4.6.7"
+  },
+  "private": true,
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "claude",
+    "spark-classic",
+    "email",
+    "macos"
+  ]
+}
